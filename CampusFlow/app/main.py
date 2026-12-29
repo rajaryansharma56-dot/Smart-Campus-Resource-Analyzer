@@ -1,4 +1,4 @@
-from fastapi import FastAPI, HTTPException, Depends
+﻿from fastapi import FastAPI, HTTPException, Depends
 from fastapi.responses import StreamingResponse
 import csv
 import io
@@ -6,7 +6,7 @@ from datetime import datetime
 from pydantic import BaseModel, Field, field_validator
 from sqlalchemy.orm import Session
 from app.database import SessionLocal, engine, Base
-from app.models import EventDB, RegistrationDB, AttendanceDB
+from app.models import EventDB, RegistrationDB, AttendanceDB, SavedEventDB
 
 Base.metadata.create_all(bind=engine)
 
@@ -979,3 +979,4 @@ def get_student_attendance_stats(
         "attendance_not_marked": unmarked,
         "attendance_percentage": attendance_percentage
     }
+

@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
+# Build files
+*.exe
+*.o
+
+# Backup files
+*_backup.py
+*before_saved_events.py
